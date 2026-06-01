@@ -1,0 +1,4 @@
+project_id = "shadowquest"
+
+[functions.verify-photo-proof]
+verify_jwt = true
